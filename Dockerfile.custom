@@ -1,0 +1,8 @@
+# 基于官方 slim 镜像，叠加知渊品牌前端
+FROM infiniflow/ragflow:v0.20.1-slim
+
+# 替换前端构建产物
+COPY web/dist /ragflow/web/dist
+
+# 替换 Logo
+COPY web/public/logo.svg /ragflow/web/dist/logo.svg

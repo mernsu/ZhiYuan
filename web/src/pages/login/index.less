@@ -1,0 +1,65 @@
+@import '../../theme/vars';
+
+.loginPage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: #F5F1EB;
+
+  .loginContainer {
+    width: 100%;
+    max-width: 420px;
+    padding: 48px 32px;
+    background: #FFFDF9;
+    border-radius: 12px;
+    border: 1px solid #D5CFC6;
+    box-shadow: 0 2px 16px rgba(61, 54, 48, 0.06);
+  }
+
+  .loginTitle {
+    font-size: 28px;
+    font-weight: 600;
+    line-height: 1.35;
+    margin-bottom: 32px;
+    color: #3D3630;
+
+    span {
+      display: block;
+      font-size: 14px;
+      font-weight: 400;
+      color: #8C847A;
+      margin-top: 6px;
+    }
+  }
+
+  .thirdPartyLoginButton {
+    margin-top: 20px;
+    border-top: 1px solid #EBE5DC;
+    padding-top: 16px;
+
+    .ant-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 44px;
+      font-size: 14px;
+      border-radius: 8px;
+      border: 1px solid #D5CFC6;
+      background: #FFFDF9;
+      color: #5C544D;
+      transition: all 0.3s ease;
+
+      &:hover {
+        color: #6B8C5C;
+        border-color: #6B8C5C;
+        background: #F2F4EC;
+      }
+
+      .anticon {
+        font-size: 18px;
+        margin-right: 10px;
+      }
+    }
+  }
+}
